@@ -8,6 +8,7 @@ CIDADES = ["Jandira", "Barueri", "Carapicuíba", "Osasco", "Itapevi", "Cotia", "
 PAGINAS = [
   {
     "slug": "portaria-de-condominio",
+    "img": ("portaria-condominio", "Porteiro atendendo o interfone na portaria de um prédio"),
     "titulo": "Portaria para Condomínio Residencial – Porteiro 12x36 | EAD Jandira e Grande SP",
     "h1": "Portaria para condomínio residencial",
     "desc": "Porteiro para prédio e condomínio residencial em escala 12x36, dia e noite, com equipe CLT, cobertura de faltas e documentação mensal para o síndico. Jandira, Barueri, Carapicuíba, Osasco e São Paulo.",
@@ -42,6 +43,7 @@ PAGINAS = [
   },
   {
     "slug": "portaria-remota",
+    "img": ("portaria-remota", "Operadora acompanhando as câmeras de um prédio"),
     "titulo": "Portaria Remota e Monitoramento para Condomínios | EAD Jandira e Grande SP",
     "h1": "Portaria remota para condomínios",
     "desc": "Portaria remota para prédios e condomínios: porteiros da EAD atendem o interfone, liberam visitantes e acompanham as câmeras a distância, 24 horas, por um valor menor que o da portaria presencial. Jandira, Barueri, Osasco e São Paulo.",
@@ -78,6 +80,7 @@ PAGINAS = [
   },
   {
     "slug": "portaria-de-obra",
+    "img": ("portaria-obra", "Porteiro na guarita de uma obra"),
     "titulo": "Portaria de Obra Terceirizada em Jandira, Barueri, Osasco e São Paulo",
     "h1": "Portaria de obra terceirizada",
     "desc": "Porteiro para obra em escala 12x36, dia e noite, com equipe própria, uniformizada e supervisionada. Controle de acesso, recebimento de materiais e bônus de 4 câmeras, DVR e alarme. Jandira, Barueri, Osasco e São Paulo.",
@@ -109,6 +112,7 @@ PAGINAS = [
   },
   {
     "slug": "limpeza-pos-obra",
+    "img": ("limpeza-pos-obra", "Limpeza de apartamento depois da obra"),
     "titulo": "Limpeza Pós-Obra para Construtoras – Grossa, Fina e Repasse | EAD",
     "h1": "Limpeza pós-obra para construtoras",
     "desc": "Limpeza pós-obra grossa, fina e repasse de entrega para construtoras e incorporadoras, com equipe CLT, encarregada na obra e controle de produção por unidade. Grande São Paulo e interior.",
@@ -136,7 +140,35 @@ PAGINAS = [
     ],
   },
   {
+    "slug": "checklist-de-entrega",
+    "img": ("checklist", "Azulejista e pintor fazendo os reparos do checklist de entrega"),
+    "titulo": "Checklist de Entrega de Obra – Reparos de Revestimento e Retoque de Pintura | EAD",
+    "h1": "Checklist de entrega",
+    "desc": "Equipe para os reparos do checklist de entrega das unidades: azulejista para troca e assentamento de peças, rejunte e retoque de pintura, junto com a limpeza pós-obra. Para construtoras e incorporadoras na Grande São Paulo e interior.",
+    "kw": "checklist de entrega de obra, reparos de checklist, azulejista para obra, retoque de pintura, vistoria de entrega de apartamento, pendências de obra",
+    "lead": "Depois da vistoria, alguém precisa resolver o que foi apontado. A EAD coloca azulejista e pintor para fechar as pendências do checklist e deixar a unidade pronta para a entrega das chaves.",
+    "msg": "Olá, gostaria de um orçamento para checklist de entrega.",
+    "blocos": [
+      ("O que a equipe de checklist resolve", [
+        "Revestimento: troca de peça trincada ou manchada, assentamento, recorte e rejunte.",
+        "Pintura: retoque de parede, teto, rodapé e batente depois dos reparos.",
+        "Limpeza do que o reparo sujou, para a unidade voltar ao ponto de entrega.",
+      ]),
+      ("Como trabalhamos na obra", [
+        "A gestão da obra passa a lista de pendências por apartamento. A equipe executa e dá baixa item por item.",
+        "Azulejista e pintor trabalham junto com a equipe de limpeza pós-obra, no mesmo contrato e com a mesma encarregada.",
+        "Medição por unidade ou por item concluído e aceito pela obra.",
+      ]),
+    ],
+    "faq": [
+      ("Vocês fazem só o checklist, sem a limpeza?", "Fazemos. Mas o resultado é melhor quando a mesma equipe cuida do reparo e da limpeza fina, porque a unidade não volta suja depois do retoque."),
+      ("O material dos reparos é por conta de quem?", "Normalmente a construtora fornece revestimento e tinta do mesmo lote usado na obra, para não dar diferença de tom. A mão de obra e as ferramentas são da EAD."),
+      ("Atendem checklist depois que o morador já recebeu as chaves?", "Sim, sob consulta. Combinamos os horários com a construtora e com o morador."),
+    ],
+  },
+  {
     "slug": "limpeza-e-conservacao",
+    "img": ("limpeza-conservacao", "Auxiliar de limpeza no hall de um prédio"),
     "titulo": "Limpeza e Conservação Terceirizada para Empresas e Condomínios | EAD",
     "h1": "Limpeza e conservação terceirizada",
     "desc": "Auxiliar de limpeza terceirizada para condomínios, escritórios, empresas e stands de vendas, com equipe CLT, uniforme e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
@@ -163,6 +195,7 @@ PAGINAS = [
   },
   {
     "slug": "recepcao-terceirizada",
+    "img": ("recepcao", "Recepcionista atendendo o telefone"),
     "titulo": "Recepção Terceirizada para Stands de Vendas e Escritórios | EAD",
     "h1": "Recepção terceirizada",
     "desc": "Recepcionista terceirizada para stands de vendas, plantões imobiliários e escritórios, com equipe uniformizada e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
@@ -261,6 +294,7 @@ def pagina(p):
 </header>
 <section>
   <div class="wrap prose">
+    <img class="capa" src="/fotos/{p['img'][0]}.jpg" alt="{html.escape(p['img'][1])}" width="1280" height="720">
     {blocos}
     <h2>Onde atendemos</h2>
     <p>Escritório em Jandira/SP. Atendemos a região oeste e a Grande São Paulo, a capital e o interior, sob consulta.</p>
@@ -293,8 +327,8 @@ def pagina(p):
 </section>
 <footer>
   <div class="wrap foot">
-    <span>© 2026 EAD Soluções Integradas Ltda · CNPJ 65.053.848/0001-24</span>
-    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/portaria-remota/">Portaria remota</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a></span>
+    <span>© 2026 EAD Soluções Integradas Ltda · CNPJ 65.053.848/0001-24 <span class="ilus">· Imagens ilustrativas</span></span>
+    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/portaria-remota/">Portaria remota</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/checklist-de-entrega/">Checklist de entrega</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a></span>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/5511927415146" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{ICONE_WA}</a>
