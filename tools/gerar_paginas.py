@@ -7,6 +7,76 @@ CIDADES = ["Jandira", "Barueri", "Carapicuíba", "Osasco", "Itapevi", "Cotia", "
 
 PAGINAS = [
   {
+    "slug": "portaria-de-condominio",
+    "titulo": "Portaria para Condomínio Residencial – Porteiro 12x36 | EAD Jandira e Grande SP",
+    "h1": "Portaria para condomínio residencial",
+    "desc": "Porteiro para prédio e condomínio residencial em escala 12x36, dia e noite, com equipe CLT, cobertura de faltas e documentação mensal para o síndico. Jandira, Barueri, Carapicuíba, Osasco e São Paulo.",
+    "kw": "portaria de condomínio, porteiro para condomínio, portaria terceirizada para prédio, porteiro 12x36, terceirização de portaria residencial, empresa de portaria Jandira",
+    "lead": "Porteiro no seu prédio, de dia e de noite, com equipe registrada e supervisionada. Para condomínios residenciais de padrão econômico e médio, onde o serviço precisa funcionar e a conta precisa fechar na cota.",
+    "msg": "Olá, gostaria de um orçamento de portaria para condomínio.",
+    "blocos": [
+      ("O que o porteiro da EAD faz no seu prédio", [
+        "Atende o interfone e só libera visitante e prestador depois de falar com o morador.",
+        "Recebe encomendas e correspondências, anota e avisa o apartamento.",
+        "Acompanha a entrada e a saída da garagem e o portão de pedestres.",
+        "Registra no livro o que acontece no turno e avisa o síndico ou o zelador quando precisa.",
+      ]),
+      ("Escalas que montamos", [
+        "24 horas, em 12x36: um turno das 7h às 19h e outro das 19h às 7h.",
+        "Só diurno ou só noturno, quando o prédio não precisa de porteiro o dia inteiro.",
+        "Modelo misto: porteiro no prédio durante o dia e portaria remota à noite.",
+      ]),
+      ("O que o síndico recebe", [
+        "Porteiros registrados em CLT, com uniforme e treinamento do posto antes de começar.",
+        "Cobertura de falta, férias e afastamento com equipe reserva. A guarita não fica vazia.",
+        "Todo mês, holerites, FGTS, INSS e folhas de ponto da equipe do prédio. O condomínio responde junto com a terceirizada, então mostramos que está tudo pago.",
+        "Contato direto com a gestão da EAD, sem central de protocolo.",
+      ]),
+    ],
+    "faq": [
+      ("Quantos porteiros um posto 24 horas precisa?", "Quatro, em escala 12x36: dois de dia e dois de noite, alternando os dias. As folgas e as férias são cobertas pela equipe reserva da EAD."),
+      ("O condomínio pode ser cobrado se a terceirizada não pagar os funcionários?", "Pode. Por isso entregamos todo mês os comprovantes de salário, FGTS e INSS da equipe do seu prédio. Fica guardado com a administração."),
+      ("Vocês atendem prédio pequeno?", "Sim. Para prédio com poucos apartamentos costuma valer mais um turno só, o modelo misto ou a portaria remota. A gente visita, olha o movimento e mostra as contas de cada opção."),
+      ("Dá para manter os porteiros que já trabalham no prédio?", "Em muitos casos, sim. Avaliamos cada um na visita e, se o síndico quiser manter, fazemos a contratação pela EAD."),
+    ],
+  },
+  {
+    "slug": "portaria-remota",
+    "titulo": "Portaria Remota e Monitoramento para Condomínios | EAD Jandira e Grande SP",
+    "h1": "Portaria remota para condomínios",
+    "desc": "Portaria remota para prédios e condomínios: porteiros da EAD atendem o interfone, liberam visitantes e acompanham as câmeras a distância, 24 horas, por um valor menor que o da portaria presencial. Jandira, Barueri, Osasco e São Paulo.",
+    "kw": "portaria remota, portaria virtual, monitoramento remoto de condomínio, portaria remota para prédio, portaria a distância, redução de custo de condomínio",
+    "lead": "O porteiro continua existindo, só não fica na guarita. Ele atende o interfone, fala com o morador, abre o portão e acompanha as câmeras do seu prédio pela central da EAD, 24 horas.",
+    "msg": "Olá, gostaria de um orçamento de portaria remota.",
+    "blocos": [
+      ("Como funciona no dia a dia", [
+        "O visitante toca o interfone e é atendido por um porteiro da EAD, por voz e vídeo.",
+        "O porteiro liga para o apartamento. Só abre depois que o morador autoriza.",
+        "O morador entra sozinho, com tag, senha ou aplicativo, a pé ou de carro.",
+        "Entregas seguem a regra que o prédio definir: armário de encomendas, zelador ou retirada pelo morador.",
+        "As câmeras ficam abertas na tela do porteiro, e as imagens ficam gravadas.",
+      ]),
+      ("Por que custa menos", [
+        "Uma guarita com porteiro 24 horas precisa de quatro funcionários em 12x36, mais as coberturas de folga e férias. Na portaria remota a mesma equipe atende mais de um prédio, e o condomínio paga só a parte dele. Na proposta mostramos a comparação com o que o prédio gasta hoje.",
+      ]),
+      ("O que avaliamos antes de instalar", [
+        "Quantas entradas o prédio tem e como é o movimento de visitantes e entregas.",
+        "O que já existe de câmera, interfone, portão automático e internet, e o que precisa ser colocado.",
+        "Internet reserva e nobreak, para o sistema continuar funcionando se faltar luz ou cair a conexão.",
+        "As regras do prédio: quem pode autorizar entrada, horário de mudança, prestadores fixos.",
+      ]),
+      ("Modelo misto", [
+        "Se o prédio tem muito movimento de dia, dá para manter um porteiro presencial no horário comercial e deixar a noite e a madrugada com a portaria remota. É onde a economia costuma ser maior sem mexer na rotina dos moradores.",
+      ]),
+    ],
+    "faq": [
+      ("Portaria remota serve para qualquer condomínio?", "Não. Funciona bem em prédio pequeno ou médio, com uma entrada de pedestres e garagem com portão automático. Em condomínio grande, com muitas torres ou muito entra e sai, a portaria presencial ou o modelo misto atendem melhor. A gente diz isso na visita."),
+      ("E se a internet do prédio cair?", "O projeto já sai com internet reserva e nobreak. Mesmo sem conexão, o morador continua entrando com a tag ou a senha dele."),
+      ("Quem recebe as encomendas?", "Depende do prédio. O mais comum é armário de encomendas ou um horário de recebimento com o zelador. Isso é combinado antes de começar e fica escrito nas regras do condomínio."),
+      ("Os moradores precisam aprovar em assembleia?", "Na maioria dos condomínios, sim, porque muda a forma de trabalho da portaria. Ajudamos o síndico com a apresentação e as contas para levar à assembleia."),
+    ],
+  },
+  {
     "slug": "portaria-de-obra",
     "titulo": "Portaria de Obra Terceirizada em Jandira, Barueri, Osasco e São Paulo",
     "h1": "Portaria de obra terceirizada",
@@ -69,7 +139,7 @@ PAGINAS = [
     "slug": "limpeza-e-conservacao",
     "titulo": "Limpeza e Conservação Terceirizada para Empresas e Condomínios | EAD",
     "h1": "Limpeza e conservação terceirizada",
-    "desc": "Auxiliar de limpeza terceirizada para escritórios, empresas, stands de vendas e condomínios, com equipe CLT, uniforme e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
+    "desc": "Auxiliar de limpeza terceirizada para condomínios, escritórios, empresas e stands de vendas, com equipe CLT, uniforme e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
     "kw": "limpeza e conservação, limpeza terceirizada, auxiliar de limpeza terceirizada, limpeza de escritório, limpeza de condomínio, empresa de limpeza Jandira",
     "lead": "Ambientes limpos e bem cuidados no dia a dia, sem atrapalhar a rotina: auxiliares de limpeza em posto fixo para escritórios, empresas, stands de vendas e condomínios.",
     "msg": "Olá, gostaria de um orçamento de limpeza e conservação.",
@@ -171,8 +241,9 @@ def pagina(p):
   <div class="wrap nav-in">
     <a class="brand" href="/" aria-label="EAD Soluções Integradas – início"><img src="/logo-ead-web.png" alt="EAD" width="60" height="42" style="height:42px;width:auto"><b>SOLUÇÕES INTEGRADAS</b></a>
     <div class="links">
-      <a href="/portaria-de-obra/">Portaria de obra</a>
-      <a href="/limpeza-pos-obra/">Limpeza pós-obra</a>
+      <a href="/portaria-de-condominio/">Condomínios</a>
+      <a href="/portaria-de-obra/">Obras</a>
+      <a href="/portaria-remota/">Portaria remota</a>
       <a href="/limpeza-e-conservacao/">Limpeza</a>
       <a href="/recepcao-terceirizada/">Recepção</a>
       <a href="/#contato">Contato</a>
@@ -223,7 +294,7 @@ def pagina(p):
 <footer>
   <div class="wrap foot">
     <span>© 2026 EAD Soluções Integradas Ltda · CNPJ 65.053.848/0001-24</span>
-    <span><a href="/">Início</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a></span>
+    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/portaria-remota/">Portaria remota</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a></span>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/5511927415146" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{ICONE_WA}</a>
@@ -238,6 +309,6 @@ for p in PAGINAS:
 urls = [f"{BASE}/"] + [f"{BASE}/{p['slug']}/" for p in PAGINAS]
 open(os.path.join(raiz, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    "".join(f"  <url><loc>{u}</loc><lastmod>2026-11-01</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    "".join(f"  <url><loc>{u}</loc><lastmod>2026-11-23</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(raiz, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("ok", len(PAGINAS))
