@@ -186,15 +186,17 @@ PAGINAS = [
     "h1": "Zelador para condomínio",
     "desc": "Zelador terceirizado para condomínios residenciais e comerciais: rotina do prédio, acompanhamento de prestadores, pequenos reparos, casa de bombas, lixo e áreas comuns, com equipe CLT e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
     "kw": "zelador para condomínio, zelador terceirizado, zeladoria predial, terceirização de zelador, zelador Jandira, zelador Barueri",
-    "lead": "O zelador é quem cuida do prédio no dia a dia: abre e fecha, acompanha quem vem fazer serviço, resolve o pequeno reparo e avisa o síndico antes que o problema cresça. A EAD coloca o zelador no seu condomínio, registrado e com cobertura de folgas.",
+    "lead": "O zelador é o braço do síndico dentro do prédio: o síndico decide, o zelador faz acontecer. Ele acompanha a portaria e a limpeza, recebe os prestadores, resolve o pequeno reparo e, quando precisa de especialista, aciona a manutenção e a jardinagem da própria EAD. Um contato só para o prédio inteiro.",
     "msg": "Olá, gostaria de um orçamento de zelador para condomínio.",
     "blocos": [
-      ("O que o zelador da EAD faz", [
+      ("O papel do zelador da EAD", [
+        "Coordena o dia a dia do prédio abaixo do síndico: portaria, limpeza e prestadores.",
         "Ronda nas áreas comuns, garagem, casa de bombas, reservatórios e quadro de energia.",
         "Acompanha prestadores de serviço e entregas de material do condomínio.",
         "Pequenos reparos: lâmpada, fechadura, torneira, ajuste de porta e portão.",
         "Organiza a coleta do lixo e mantém as áreas comuns em ordem.",
-        "Avisa o síndico sobre o que precisa de manutenção e acompanha a execução.",
+        "Quando passa do pequeno reparo, aciona o eletricista, o encanador ou a jardinagem da EAD e acompanha a execução.",
+        "Reporta ao síndico o que foi feito, o que precisa de manutenção e o que está para vencer.",
       ]),
       ("O que o síndico recebe", [
         "Zelador registrado em CLT, com uniforme e treinamento do prédio antes de começar.",
@@ -205,6 +207,7 @@ PAGINAS = [
     ],
     "faq": [
       ("Qual a jornada do zelador?", "Normalmente de segunda a sexta em horário comercial, com meio período no sábado quando o prédio precisa. Montamos a escala conforme a rotina do condomínio."),
+      ("O zelador faz serviço elétrico?", "Só o reparo simples, como lâmpada e tomada. Quadro de energia e instalação ficam com o eletricista da EAD, habilitado em NR-10. Isso protege o condomínio."),
       ("O zelador substitui o porteiro?", "Não. O porteiro cuida da entrada; o zelador cuida do prédio. Em prédio pequeno dá para combinar as duas funções, e a gente mostra as contas de cada opção."),
       ("Dá para manter o zelador que já trabalha no prédio?", "Em muitos casos, sim. Avaliamos na visita e, se o síndico quiser, fazemos a contratação pela EAD."),
     ],

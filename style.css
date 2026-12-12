@@ -92,3 +92,5 @@ footer{background:#050f25;color:#8FA3C8;font-size:14px;padding:28px 0}
 .capa{display:block;width:100%;height:auto;max-width:980px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:0 auto 40px;border:1px solid var(--line)}
 .bonus .fotoremota{display:block;width:100%;height:auto;border-radius:14px;margin-top:22px;aspect-ratio:16/9;object-fit:cover}
 .ilus{opacity:.7}
+#pacote .chips{margin-top:28px}
+#pacote .chip{color:var(--ink,#0f1d3d);background:#fff;border-color:rgba(15,29,61,.18);font-weight:600}
