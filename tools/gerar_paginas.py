@@ -179,6 +179,70 @@ PAGINAS = [
       ("Vocês atendem stand de vendas no fim de semana?", "Sim. Montamos a escala conforme o horário de funcionamento do stand, inclusive sábados, domingos e feriados."),
     ],
   },
+  {
+    "slug": "manutencao-predial",
+    "img": None,
+    "titulo": "Manutenção Predial – Eletricista e Encanador para Condomínios e Empresas | EAD",
+    "h1": "Manutenção predial",
+    "desc": "Eletricista e encanador para condomínios, empresas e obras: manutenção preventiva e corretiva de instalações elétricas e hidráulicas, por chamado ou contrato mensal. Jandira, Barueri, Osasco e São Paulo.",
+    "kw": "manutenção predial, eletricista para condomínio, encanador para condomínio, manutenção elétrica predial, manutenção hidráulica, manutenção preventiva condomínio, empresa de manutenção predial Jandira",
+    "lead": "Tomada que não funciona, disjuntor que desarma, vazamento, descarga que não para. A EAD manda eletricista e encanador para resolver no seu prédio ou na sua empresa, por chamado ou com visita programada todo mês.",
+    "msg": "Olá, gostaria de um orçamento de manutenção predial.",
+    "blocos": [
+      ("Elétrica", [
+        "Troca de tomadas, interruptores, lâmpadas, reatores e luminárias das áreas comuns.",
+        "Revisão de quadros de distribuição, disjuntores e circuitos que desarmam.",
+        "Iluminação de garagem, escadas, fachada e luz de emergência.",
+        "Instalação de pontos novos e pequenas adequações.",
+      ]),
+      ("Hidráulica", [
+        "Vazamentos em torneiras, registros, sifões e tubulações aparentes.",
+        "Descargas, válvulas, boias de caixa d'água e bombas de recalque.",
+        "Desentupimento de pias, ralos e caixas de inspeção.",
+        "Revisão periódica da casa de bombas e dos reservatórios.",
+      ]),
+      ("Como funciona", [
+        "Chamado avulso: você pede, a gente agenda a visita e passa o valor antes de executar.",
+        "Contrato mensal: visita programada para manutenção preventiva e prioridade no atendimento de chamados.",
+        "Relatório do que foi feito em cada visita, com fotos, para o síndico ou a administração.",
+        "Serviços que exigem responsável técnico saem com a ART do engenheiro ou técnico habilitado.",
+      ]),
+    ],
+    "faq": [
+      ("Vocês atendem chamado avulso ou só contrato?", "Os dois. O chamado avulso resolve o problema do dia. O contrato mensal inclui visitas preventivas e prioridade quando algo quebra."),
+      ("O material está incluso?", "Peças e materiais são orçados à parte e só compramos com a aprovação do cliente. A mão de obra e as ferramentas são da EAD."),
+      ("Dá para juntar com portaria e limpeza?", "Sim. Portaria, limpeza, jardinagem e manutenção no mesmo contrato, com um fornecedor só e contato direto com a gestão."),
+    ],
+  },
+  {
+    "slug": "jardinagem",
+    "img": None,
+    "titulo": "Jardinagem para Condomínios e Empresas – Manutenção de Áreas Verdes | EAD",
+    "h1": "Jardinagem e manutenção de áreas verdes",
+    "desc": "Jardinagem para condomínios, empresas e stands de vendas: corte de grama, poda, limpeza de canteiros, adubação e irrigação, com visitas programadas. Jandira, Barueri, Osasco e São Paulo.",
+    "kw": "jardinagem para condomínio, jardineiro para condomínio, manutenção de jardim, corte de grama, poda de árvores e arbustos, paisagismo condomínio, jardinagem Jandira",
+    "lead": "Grama cortada, canteiro limpo e planta bem cuidada. A EAD mantém as áreas verdes do seu condomínio ou da sua empresa com visitas programadas, sem você precisar ficar lembrando ninguém.",
+    "msg": "Olá, gostaria de um orçamento de jardinagem.",
+    "blocos": [
+      ("O que fazemos", [
+        "Corte de grama, acabamento de bordas e recolhimento do material cortado.",
+        "Poda de arbustos, cercas vivas e plantas ornamentais.",
+        "Limpeza de canteiros, retirada de mato e folhas.",
+        "Adubação, controle de pragas comuns e cuidado com a irrigação.",
+        "Reforma de canteiros e plantio de mudas, sob orçamento.",
+      ]),
+      ("Como funciona", [
+        "Frequência combinada com você: semanal, quinzenal ou mensal.",
+        "Equipe uniformizada, com ferramentas e equipamentos próprios.",
+        "Registro com fotos de cada visita para o síndico ou a administração.",
+      ]),
+    ],
+    "faq": [
+      ("Qual a frequência ideal?", "Depende do tamanho da área e da época do ano. No verão a grama cresce mais rápido e costuma pedir visita quinzenal. A gente visita e propõe a frequência."),
+      ("Vocês recolhem o que cortam?", "Sim. O material cortado é ensacado e deixado no ponto de coleta do local, ou levado embora quando combinado."),
+      ("Atendem stand de vendas e empresa?", "Sim. Mantemos jardins de condomínios, empresas e stands de vendas, inclusive junto com a limpeza e a recepção."),
+    ],
+  },
 ]
 
 ICONE_WA = open(os.path.join(os.path.dirname(__file__), "wa.svg"), encoding="utf-8").read()
@@ -209,6 +273,7 @@ def pagina(p):
         ],
     }
     wa = WA + p["msg"].replace(" ", "%20").replace(",", "%2C")
+    capa = f'<img class="capa" src="/fotos/{p["img"][0]}.jpg" alt="{html.escape(p["img"][1])}" width="1280" height="720">' if p.get('img') else ''
     cidades = "".join(f"<span>{c}</span>" for c in CIDADES)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -240,6 +305,7 @@ def pagina(p):
       <a href="/portaria-de-obra/">Obras</a>
       <a href="/limpeza-e-conservacao/">Limpeza</a>
       <a href="/recepcao-terceirizada/">Recepção</a>
+      <a href="/manutencao-predial/">Manutenção</a>
       <a href="/#contato">Contato</a>
     </div>
     <a class="btn" href="{wa}" target="_blank" rel="noopener">Pedir orçamento</a>
@@ -255,7 +321,7 @@ def pagina(p):
 </header>
 <section>
   <div class="wrap prose">
-    <img class="capa" src="/fotos/{p['img'][0]}.jpg" alt="{html.escape(p['img'][1])}" width="1280" height="720">
+    {capa}
     {blocos}
     <h2>Onde atendemos</h2>
     <p>Escritório em Jandira/SP. Atendemos a região oeste e a Grande São Paulo, a capital e o interior, sob consulta.</p>
@@ -289,7 +355,7 @@ def pagina(p):
 <footer>
   <div class="wrap foot">
     <span>© 2026 EAD Soluções Integradas Ltda · CNPJ 65.053.848/0001-24 <span class="ilus">· Imagens ilustrativas</span></span>
-    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/checklist-de-entrega/">Checklist de entrega</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a></span>
+    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/checklist-de-entrega/">Checklist de entrega</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a> · <a href="/manutencao-predial/">Manutenção predial</a> · <a href="/jardinagem/">Jardinagem</a></span>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/5511927415146" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{ICONE_WA}</a>
@@ -304,6 +370,6 @@ for p in PAGINAS:
 urls = [f"{BASE}/"] + [f"{BASE}/{p['slug']}/" for p in PAGINAS]
 open(os.path.join(raiz, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    "".join(f"  <url><loc>{u}</loc><lastmod>2026-11-23</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    "".join(f"  <url><loc>{u}</loc><lastmod>2026-12-12</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(raiz, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("ok", len(PAGINAS))
