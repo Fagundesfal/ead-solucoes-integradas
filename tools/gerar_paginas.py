@@ -181,7 +181,7 @@ PAGINAS = [
   },
   {
     "slug": "zelador-para-condominio",
-    "img": None,
+    "img": ("zelador", "Zelador da EAD orientando a equipe no condomínio"),
     "titulo": "Zelador para Condomínio Terceirizado – Zeladoria Predial | EAD Jandira e Grande SP",
     "h1": "Zelador para condomínio",
     "desc": "Zelador terceirizado para condomínios residenciais e comerciais: rotina do prédio, acompanhamento de prestadores, pequenos reparos, casa de bombas, lixo e áreas comuns, com equipe CLT e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
@@ -214,7 +214,7 @@ PAGINAS = [
   },
   {
     "slug": "manutencao-predial",
-    "img": None,
+    "img": ("manutencao-eletricista", "Eletricista da EAD fazendo manutenção no quadro de energia"),
     "titulo": "Manutenção Predial – Eletricista e Encanador para Condomínios e Empresas | EAD",
     "h1": "Manutenção predial",
     "desc": "Eletricista e encanador para condomínios, empresas e obras: manutenção preventiva e corretiva de instalações elétricas e hidráulicas, por chamado ou contrato mensal. Jandira, Barueri, Osasco e São Paulo.",
@@ -249,7 +249,7 @@ PAGINAS = [
   },
   {
     "slug": "jardinagem",
-    "img": None,
+    "img": ("jardinagem", "Equipe de jardinagem da EAD cuidando das áreas verdes do condomínio"),
     "titulo": "Jardinagem para Condomínios e Empresas – Manutenção de Áreas Verdes | EAD",
     "h1": "Jardinagem e manutenção de áreas verdes",
     "desc": "Jardinagem para condomínios, empresas e stands de vendas: corte de grama, poda, limpeza de canteiros, adubação e irrigação, com visitas programadas. Jandira, Barueri, Osasco e São Paulo.",
