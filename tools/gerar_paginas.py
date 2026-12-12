@@ -180,6 +180,36 @@ PAGINAS = [
     ],
   },
   {
+    "slug": "zelador-para-condominio",
+    "img": None,
+    "titulo": "Zelador para Condomínio Terceirizado – Zeladoria Predial | EAD Jandira e Grande SP",
+    "h1": "Zelador para condomínio",
+    "desc": "Zelador terceirizado para condomínios residenciais e comerciais: rotina do prédio, acompanhamento de prestadores, pequenos reparos, casa de bombas, lixo e áreas comuns, com equipe CLT e cobertura de faltas. Jandira, Barueri, Osasco e São Paulo.",
+    "kw": "zelador para condomínio, zelador terceirizado, zeladoria predial, terceirização de zelador, zelador Jandira, zelador Barueri",
+    "lead": "O zelador é quem cuida do prédio no dia a dia: abre e fecha, acompanha quem vem fazer serviço, resolve o pequeno reparo e avisa o síndico antes que o problema cresça. A EAD coloca o zelador no seu condomínio, registrado e com cobertura de folgas.",
+    "msg": "Olá, gostaria de um orçamento de zelador para condomínio.",
+    "blocos": [
+      ("O que o zelador da EAD faz", [
+        "Ronda nas áreas comuns, garagem, casa de bombas, reservatórios e quadro de energia.",
+        "Acompanha prestadores de serviço e entregas de material do condomínio.",
+        "Pequenos reparos: lâmpada, fechadura, torneira, ajuste de porta e portão.",
+        "Organiza a coleta do lixo e mantém as áreas comuns em ordem.",
+        "Avisa o síndico sobre o que precisa de manutenção e acompanha a execução.",
+      ]),
+      ("O que o síndico recebe", [
+        "Zelador registrado em CLT, com uniforme e treinamento do prédio antes de começar.",
+        "Cobertura de folga, férias e afastamento com equipe reserva.",
+        "Todo mês, holerite, FGTS, INSS e folha de ponto para a administração.",
+        "Se o prédio precisar, eletricista, encanador e jardinagem da própria EAD no mesmo contrato.",
+      ]),
+    ],
+    "faq": [
+      ("Qual a jornada do zelador?", "Normalmente de segunda a sexta em horário comercial, com meio período no sábado quando o prédio precisa. Montamos a escala conforme a rotina do condomínio."),
+      ("O zelador substitui o porteiro?", "Não. O porteiro cuida da entrada; o zelador cuida do prédio. Em prédio pequeno dá para combinar as duas funções, e a gente mostra as contas de cada opção."),
+      ("Dá para manter o zelador que já trabalha no prédio?", "Em muitos casos, sim. Avaliamos na visita e, se o síndico quiser, fazemos a contratação pela EAD."),
+    ],
+  },
+  {
     "slug": "manutencao-predial",
     "img": None,
     "titulo": "Manutenção Predial – Eletricista e Encanador para Condomínios e Empresas | EAD",
@@ -355,7 +385,7 @@ def pagina(p):
 <footer>
   <div class="wrap foot">
     <span>© 2026 EAD Soluções Integradas Ltda · CNPJ 65.053.848/0001-24 <span class="ilus">· Imagens ilustrativas</span></span>
-    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/checklist-de-entrega/">Checklist de entrega</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a> · <a href="/manutencao-predial/">Manutenção predial</a> · <a href="/jardinagem/">Jardinagem</a></span>
+    <span><a href="/">Início</a> · <a href="/portaria-de-condominio/">Portaria de condomínio</a> · <a href="/portaria-de-obra/">Portaria de obra</a> · <a href="/limpeza-pos-obra/">Limpeza pós-obra</a> · <a href="/checklist-de-entrega/">Checklist de entrega</a> · <a href="/limpeza-e-conservacao/">Limpeza e conservação</a> · <a href="/recepcao-terceirizada/">Recepção</a> · <a href="/zelador-para-condominio/">Zelador</a> · <a href="/manutencao-predial/">Manutenção predial</a> · <a href="/jardinagem/">Jardinagem</a></span>
   </div>
 </footer>
 <a class="wa" href="https://wa.me/5511927415146" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{ICONE_WA}</a>
